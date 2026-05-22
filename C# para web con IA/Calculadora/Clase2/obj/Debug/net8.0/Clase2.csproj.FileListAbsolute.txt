@@ -1,0 +1,14 @@
+C:\Users\Cristhian Lopez\Documents\Curso de C#\Education IT\C# para web con IA\Calculadora\Clase2\bin\Debug\net8.0\Clase2.exe
+C:\Users\Cristhian Lopez\Documents\Curso de C#\Education IT\C# para web con IA\Calculadora\Clase2\bin\Debug\net8.0\Clase2.deps.json
+C:\Users\Cristhian Lopez\Documents\Curso de C#\Education IT\C# para web con IA\Calculadora\Clase2\bin\Debug\net8.0\Clase2.runtimeconfig.json
+C:\Users\Cristhian Lopez\Documents\Curso de C#\Education IT\C# para web con IA\Calculadora\Clase2\bin\Debug\net8.0\Clase2.dll
+C:\Users\Cristhian Lopez\Documents\Curso de C#\Education IT\C# para web con IA\Calculadora\Clase2\bin\Debug\net8.0\Clase2.pdb
+C:\Users\Cristhian Lopez\Documents\Curso de C#\Education IT\C# para web con IA\Calculadora\Clase2\obj\Debug\net8.0\Clase2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Cristhian Lopez\Documents\Curso de C#\Education IT\C# para web con IA\Calculadora\Clase2\obj\Debug\net8.0\Clase2.AssemblyInfoInputs.cache
+C:\Users\Cristhian Lopez\Documents\Curso de C#\Education IT\C# para web con IA\Calculadora\Clase2\obj\Debug\net8.0\Clase2.AssemblyInfo.cs
+C:\Users\Cristhian Lopez\Documents\Curso de C#\Education IT\C# para web con IA\Calculadora\Clase2\obj\Debug\net8.0\Clase2.csproj.CoreCompileInputs.cache
+C:\Users\Cristhian Lopez\Documents\Curso de C#\Education IT\C# para web con IA\Calculadora\Clase2\obj\Debug\net8.0\Clase2.dll
+C:\Users\Cristhian Lopez\Documents\Curso de C#\Education IT\C# para web con IA\Calculadora\Clase2\obj\Debug\net8.0\refint\Clase2.dll
+C:\Users\Cristhian Lopez\Documents\Curso de C#\Education IT\C# para web con IA\Calculadora\Clase2\obj\Debug\net8.0\Clase2.pdb
+C:\Users\Cristhian Lopez\Documents\Curso de C#\Education IT\C# para web con IA\Calculadora\Clase2\obj\Debug\net8.0\Clase2.genruntimeconfig.cache
+C:\Users\Cristhian Lopez\Documents\Curso de C#\Education IT\C# para web con IA\Calculadora\Clase2\obj\Debug\net8.0\ref\Clase2.dll
